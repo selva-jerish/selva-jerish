@@ -19,7 +19,7 @@
 <br>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID/"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/m-selva-jerish-62235b2ab/"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:mjerish1@gmail.com"><img src="https://img.shields.io/badge/Email-C2185B?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </div>
 
