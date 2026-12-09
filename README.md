@@ -10,9 +10,9 @@
 <br>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=ff69b4&labelColor=4a0d2e" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&color=ff69b4&labelColor=4a0d2e" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=for-the-badge&color=ff69b4&labelColor=4a0d2e" alt="Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=selva-jerish&style=for-the-badge&color=ff69b4&labelColor=4a0d2e" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/selva-jerish?style=for-the-badge&color=ff69b4&labelColor=4a0d2e" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/selva-jerish?style=for-the-badge&color=ff69b4&labelColor=4a0d2e" alt="Stars"/>
 </div>
 
 <br>
