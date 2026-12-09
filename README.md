@@ -1,6 +1,6 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9a9e,50:ff69b4,100:c2185b&height=300&section=header&text=Selva%20Jerish%20M&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20PHP%20%26%20JavaScript%20%7C%20Fresher&descAlignY=55&descAlign=50"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=300&section=header&text=George%20Jeron%20M&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20GenAI%20Engineer%20%7C%20React%20Specialist&descAlignY=55&descAlign=50"/>
 </div>
 
 <!-- Typing effect -->
